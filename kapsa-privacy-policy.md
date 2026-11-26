@@ -45,7 +45,11 @@ Kapsa uses Google user data only to provide the backup feature you authorize, no
 
 Kapsa does not show advertisements, does not include analytics or crash-reporting services, and does not offer in-app purchases.
 
-If you contact support, the developer receives your email address, message and any attachments you choose to send. Support actions open your email app and do not automatically attach notes, recordings or diagnostic files. Opening external links, including these documents on GitHub, exposes ordinary browsing information to the destination under its own policies.
+If you contact support, the developer receives your email address, message and any attachments you choose to send. Support actions open your email app and do not automatically attach notes, recordings or diagnostic files. Opening external links exposes ordinary browsing information to the destination under its own policies.
+
+## Website
+
+This policy and the Kapsa terms are published on vinsho.org as static pages without analytics, advertising or tracking scripts. Cloudflare, the website host, may process IP addresses, requested URLs and ordinary request or security information to deliver and protect the site. See [Cloudflare’s Privacy Policy](https://www.cloudflare.com/privacypolicy/).
 
 ## Purposes and sharing
 
@@ -67,7 +71,7 @@ Kapsa is not directed to children and is intended for users old enough to use a 
 
 Kapsa relies on operating-system storage and access controls, secure storage for sign-in tokens, HTTPS for network requests, and the security controls of connected providers. It does not encrypt pockets or backup files itself. Protect your device and backup destinations; no storage or transmission method is completely secure.
 
-OpenAI, Google, Apple, GitHub and email or document providers may process information outside your country under their policies and applicable transfer safeguards.
+OpenAI, Google, Apple, Cloudflare and email or document providers may process information outside your country under their policies and applicable transfer safeguards.
 
 ## Changes and contact
 
