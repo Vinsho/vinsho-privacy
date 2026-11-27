@@ -1,12 +1,12 @@
 # Kapsa Terms of Service
 
-Last updated: November 26, 2026
+Last updated: November 27, 2026
 
 These Terms govern your use of Kapsa, a voice notes app provided by Vinsho. By using the app, you agree to these Terms. If you do not agree, do not use it. Mandatory consumer rights remain unaffected.
 
 ## The app
 
-Kapsa records short voice notes, transcribes them and files the text into Markdown pages (pockets) on your device, such as shopping lists, to-dos and ideas. It also offers a Markdown editor, capture history with undo, Quick record triggers, and backups. Features depend on platform, version, device capabilities and service availability. No separate Kapsa account is required.
+Kapsa records short voice notes, transcribes them and files the text into Markdown pages (pockets) on your device, such as shopping lists, to-dos and ideas. It also offers a Markdown editor, capture history with undo, Quick record triggers, backups, and optional sync and sharing with a Kapsa account. Features depend on platform, version, device capabilities and service availability. A Kapsa account is needed only for sync and sharing.
 
 You receive a limited, non-exclusive right to use the app for its intended purpose, subject to these Terms and the applicable app-store license. The app and its branding remain the property of their respective owners.
 
@@ -21,6 +21,12 @@ AI transcription and filing can be wrong. Kapsa may mishear words, put a note in
 You retain your rights in the notes and recordings you create. You authorize only the processing needed to operate the features you use, including sending recordings and pocket summaries to OpenAI and backups to the destination you choose, as described in the [Kapsa Privacy Policy](kapsa-privacy-policy.md).
 
 Do not record other people without any permission required by law, and do not record information you are not allowed to share with OpenAI. You are responsible for content you record, store, back up or share.
+
+## Accounts, sync and sharing
+
+Sync and sharing require signing in with Google or Apple. Syncing your own pockets requires Premium; pockets shared with you sync without it. When you share a pocket, anyone with its invite code or QR code can join until the code expires, and members can read and change the pocket. Share codes only with people you trust, and remove members you no longer want. You are responsible for content you put in shared pockets.
+
+Sync depends on connectivity and the Kapsa server's availability and is not a backup. Deleting your account deletes the pockets you own from the server, including for people you shared them with.
 
 ## Storage and backups
 

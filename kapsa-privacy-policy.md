@@ -1,6 +1,6 @@
 # Kapsa Privacy Policy
 
-Last updated: November 26, 2026
+Last updated: November 27, 2026
 
 Kapsa is a voice notes app provided by Vinsho. You record a short voice note, and Kapsa turns it into text and files it into your Markdown pages, called pockets. This policy explains how the app handles information. Features may vary by platform and version.
 
@@ -8,7 +8,7 @@ Kapsa is a voice notes app provided by Vinsho. You record a short voice note, an
 
 Kapsa stores your pockets on your device as Markdown files, together with each pocket's name, folder, colour, icon and pin order. It also keeps a capture history (up to the latest 200 captures) with each transcript and the changes it made, so you can undo them. App preferences, such as theme, language, the selected AI model and your voice-input consent, are stored locally.
 
-Kapsa does not require a Kapsa account and the developer does not operate a server for your notes. Pockets are not automatically sent to the developer. Information leaves the device only through the features described below. On Android, the operating system may include Kapsa's app data in your device backup according to your system backup settings.
+Kapsa works without an account. Without one, pockets stay on your device and are not sent to the developer. Information leaves the device only through the features described below. On Android, the operating system may include Kapsa's app data in your device backup according to your system backup settings.
 
 ## Microphone and recordings
 
@@ -28,6 +28,18 @@ When a recording is processed, Kapsa sends to OpenAI:
 OpenAI returns the transcript and a proposed list of changes. Kapsa checks these changes on your device before applying them to your pockets. Kapsa also asks OpenAI which models your account can use, to choose one for filing.
 
 OpenAI processes this information as a provider of the ChatGPT account you signed in with, under its own terms, privacy policy and your account settings. See the [OpenAI Privacy Policy](https://openai.com/policies/privacy-policy/). These services are available to Kapsa through your ChatGPT sign-in and may change or stop working. Do not record information you are not willing to send to OpenAI. Signing out removes the stored tokens from the device; it does not delete information OpenAI already received.
+
+## Accounts, sync and sharing
+
+Signing in to sync is optional. You sign in with Google or Sign in with Apple; Kapsa creates an account on the Kapsa server (kapsa-pocket.vinsho.org), operated by the developer. The account stores your name and email address as provided by Google or Apple (Apple may provide a private relay address), the identifier of your sign-in provider, and whether your account has Premium. Kapsa keeps the server's sign-in token in your device's secure storage.
+
+While you are signed in, Kapsa sends to the server the pockets that sync for your account: their names, folders, colours, icons, pin order and content, and later changes to them. Syncing your own pockets requires Premium; pockets shared with you sync for everyone. The server keeps the latest version of each pocket so your devices can download it, and keeps deleted pockets and items for 30 days so that every device can catch up, then removes them.
+
+When you share a pocket, the server creates an invite code valid for 7 days and stores only a hash of it. Anyone who has the code or its QR code can join until it expires. Members of a shared pocket can read and change its content and see the names of the other members. The owner can remove members; members can leave.
+
+You can sign out at any time; pockets shared by others then leave your device and your own pockets stay on it. Deleting your account in Settings deletes it from the server together with the pockets you own, including for the people you shared them with.
+
+Google Sign-In and Sign in with Apple are covered by the [Google Privacy Policy](https://policies.google.com/privacy) and the [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
 
 ## Backups and files
 
@@ -49,19 +61,19 @@ If you contact support, the developer receives your email address, message and a
 
 ## Website
 
-This policy and the Kapsa terms are published on vinsho.org as static pages without analytics, advertising or tracking scripts. Cloudflare, the website host, may process IP addresses, requested URLs and ordinary request or security information to deliver and protect the site. See [Cloudflare’s Privacy Policy](https://www.cloudflare.com/privacypolicy/).
+The Kapsa homepage (kapsa.vinsho.org), this policy and the Kapsa terms are static pages without analytics, advertising or tracking scripts. Cloudflare, the website host, may process IP addresses, requested URLs and ordinary request or security information to deliver and protect the site. See [Cloudflare’s Privacy Policy](https://www.cloudflare.com/privacypolicy/).
 
 ## Purposes and sharing
 
 Information is processed to provide the features you request, respond to support, protect the app and meet legal obligations. Where applicable data-protection law requires a legal basis, these purposes rely on performance of the service, your consent for voice input and optional backups, legitimate interests in support and security, or legal obligations, as appropriate. You can withdraw optional access through app or system settings, for example by revoking microphone access, signing out of ChatGPT or disconnecting backups; withdrawal does not undo earlier lawful processing.
 
-The developer does not sell your notes or recordings and does not use them for advertising. Information is shared only with the providers described above, recipients you choose, or where legally required or necessary to protect rights and security.
+The developer does not sell your notes or recordings and does not use them for advertising. Synced pockets on the Kapsa server are used only to provide sync and sharing. Information is shared only with the providers described above, people you share pockets with, recipients you choose, or where legally required or necessary to protect rights and security.
 
 ## Retention, deletion and your rights
 
 Pockets remain on your device until you delete them in the app, clear app data or uninstall Kapsa, subject to operating-system backup and restore behaviour. Deleting a pocket does not remove copies in earlier backups or files you shared; delete those separately. Queued recordings are deleted after transcription; capture history keeps the latest 200 captures.
 
-You may have rights to access, correct, export or delete personal information, restrict or object to processing, withdraw consent, and complain to a data-protection authority. For information controlled by the developer, contact [vinsho.read@gmail.com](mailto:vinsho.read@gmail.com) with the subject **Kapsa privacy request**. The developer does not hold your pockets or recordings and cannot retrieve or erase information stored only on your device, in your backups, or with OpenAI or Google. Contact those providers directly for information they hold.
+You may have rights to access, correct, export or delete personal information, restrict or object to processing, withdraw consent, and complain to a data-protection authority. For information controlled by the developer, including your Kapsa account and synced pockets, contact [vinsho.read@gmail.com](mailto:vinsho.read@gmail.com) with the subject **Kapsa privacy request**, or delete your account in Settings. The developer cannot retrieve or erase information stored only on your device, in your backups, or with OpenAI, Google or Apple. Contact those providers directly for information they hold.
 
 ## Children
 
@@ -69,9 +81,9 @@ Kapsa is not directed to children and is intended for users old enough to use a 
 
 ## Security and international processing
 
-Kapsa relies on operating-system storage and access controls, secure storage for sign-in tokens, HTTPS for network requests, and the security controls of connected providers. It does not encrypt pockets or backup files itself. Protect your device and backup destinations; no storage or transmission method is completely secure.
+Kapsa relies on operating-system storage and access controls, secure storage for sign-in tokens, HTTPS for network requests, access rules on the Kapsa server, and the security controls of connected providers. It does not add its own end-to-end encryption to pockets, synced data or backup files. Protect your device and backup destinations; no storage or transmission method is completely secure.
 
-OpenAI, Google, Apple, Cloudflare and email or document providers may process information outside your country under their policies and applicable transfer safeguards.
+OpenAI, Google, Apple, Cloudflare, the Kapsa server's hosting provider and email or document providers may process information outside your country under their policies and applicable transfer safeguards.
 
 ## Changes and contact
 
