@@ -1,6 +1,6 @@
 # Classling Privacy Policy
 
-Last updated: November 13, 2026
+Last updated: November 30, 2026
 
 Classling (also known as Class Ledger) is a classroom management app provided by Vinsho. This policy explains how the app handles information. Features may vary by platform and version.
 
@@ -52,7 +52,9 @@ Classling does not send student names, grades, notes, photos or other classroom 
 
 ## Advertising, analytics and support
 
-Classling does not serve advertisements. Android and iOS release builds use Google Analytics for Firebase to understand app usage (such as screen visits, first opens and purchase actions) and Firebase Crashlytics to diagnose crashes and errors. Successful purchase events include the product identifier, price and currency. These services process app-instance or installation identifiers, app and device information, usage events, approximate location derived from masked IP addresses, and technical diagnostics. Advertising identifier collection and advertising personalization are disabled. Debug and isolated QA builds do not enable this reporting.
+Android versions that include ads use Google AdMob to show a banner on the class list for users without Premium. Once you save a grade in your own class, a full-screen ad may appear on the class list after you save grades or attendance and return to it. Premium removes ads. Ad requests are non-personalized and limited to general-audience (G-rated) content. Classling excludes the Android advertising ID permission and keeps student names, classroom records, grades, notes and account details out of ad requests. Google may process IP addresses, approximate location derived from IP, app or device identifiers, diagnostic information, and interactions such as ad impressions and taps to deliver and measure ads and prevent fraud. Where required, Classling asks for your choice through Google's consent message before loading ads. You can revisit your choice in Settings → Ad privacy when available. See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
+
+Android and iOS release builds use Google Analytics for Firebase to understand app usage (such as screen visits, first opens and purchase actions) and Firebase Crashlytics to diagnose crashes and errors. Successful purchase events include the product identifier, price and currency. These services process app-instance or installation identifiers, app and device information, usage events, approximate location derived from masked IP addresses, and technical diagnostics. Advertising identifier collection and advertising personalization are disabled. Debug and isolated QA builds do not enable this reporting.
 
 Classling does not attach student names, classroom identifiers, grades, notes, photos, imported files or account details to analytics events or app-reported errors. Screen events use fixed route templates. App-reported errors include the error type and stack trace; free-text exception messages and contextual record values are removed. Firebase may also collect native crash diagnostics and basic device information. The class analytics feature calculates classroom statistics locally. See [Firebase privacy information](https://firebase.google.com/support/privacy) and the [Google Privacy Policy](https://policies.google.com/privacy).
 
@@ -66,7 +68,7 @@ The Classling homepage and legal pages use local static assets. They do not requ
 
 Information is processed to provide the features you request, manage purchases, respond to support, protect the service and meet legal obligations. Where applicable data-protection law requires a legal basis, these purposes rely on performance of the service contract, your consent for optional processing, legitimate interests in support and security, or legal obligations, as appropriate. You can withdraw optional access through app or system settings; withdrawal does not undo earlier lawful processing.
 
-The developer does not sell classroom records or use them for targeted advertising. Information may be disclosed to the providers described above, recipients you select, or where legally required or necessary to protect rights and security.
+The developer does not sell classroom records or use them for advertising. Information may be disclosed to the providers described above, recipients you select, or where legally required or necessary to protect rights and security.
 
 ## Retention, deletion and your rights
 
